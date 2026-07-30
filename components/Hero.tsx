@@ -57,7 +57,7 @@ export default function Hero() {
                 <img
                   src="/badge_pic.png"
                   alt="Soufiane Mejahed"
-                  className="w-full aspect-[4/5] object-cover rounded"
+                  className="w-full aspect-square object-cover rounded-full"
                 />
                 <div className="mt-3 flex items-center justify-between font-mono text-[11px] text-muted">
                   <span className="text-mint">● soufiane_mejahed.jpg</span>
