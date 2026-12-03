@@ -16,12 +16,12 @@ export const metadata: Metadata = {
   twitter: { card: "summary", title, description },
 };
 
-export const viewport: Viewport = { themeColor: "#111111" };
+export const viewport: Viewport = { themeColor: "#0B1222" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fr">
-      <body className="font-sans bg-page text-[#ABABAB] antialiased">{children}</body>
+      <body className="font-sans bg-page text-[#AAB4C8] antialiased">{children}</body>
     </html>
   );
 }

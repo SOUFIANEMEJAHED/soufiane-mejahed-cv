@@ -36,7 +36,7 @@ function Tile({ img, letter, icon: Icon, light }: { img?: string; letter?: strin
       </span>
     );
   return (
-    <span className={`${base} ${light ? "bg-[#F2F2F2] text-[#111]" : "bg-chip border border-line text-strong"} text-[13px] font-semibold tracking-tight`}>
+    <span className={`${base} ${light ? "bg-[#EEF2FA] text-[#0B1222]" : "bg-chip border border-line text-strong"} text-[13px] font-semibold tracking-tight`}>
       {letter}
     </span>
   );
@@ -188,7 +188,7 @@ export default function Home() {
           rel="noopener noreferrer"
           className="group inline-flex items-center gap-2.5 rounded-full bg-[#1B2A4A] border border-[#2B4A86] pl-1 pr-3 py-1 text-[13px] text-[#CFE0FF] hover:border-[#4A75C4] transition-colors max-w-full"
         >
-          <span className="rounded-full bg-[#0E1626] px-2 py-0.5 text-[12px] font-medium text-white">Nouveau</span>
+          <span className="rounded-full bg-[#0B1222] px-2 py-0.5 text-[12px] font-medium text-white">Nouveau</span>
           <span className="truncate">Plein du Jour, le carburant le moins cher sans pub</span>
           <ArrowRight className="w-3.5 h-3.5 shrink-0 transition-transform group-hover:translate-x-0.5" />
         </a>

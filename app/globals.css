@@ -10,8 +10,10 @@
 
 html,
 body {
-  background-color: #111111;
-  color: #a1a1a1;
+  background-image: radial-gradient(1200px 520px at 50% -180px, rgba(64, 112, 220, 0.16), transparent 70%);
+  background-repeat: no-repeat;
+  background-color: #0B1222;
+  color: #AAB4C8;
 }
 
 body {
@@ -19,12 +21,12 @@ body {
 }
 
 ::selection {
-  background: rgba(255, 255, 255, 0.18);
+  background: rgba(120, 160, 255, 0.28);
   color: #ededed;
 }
 
 a:focus-visible {
-  outline: 2px solid #ededed;
+  outline: 2px solid #7FA6FF;
   outline-offset: 3px;
   border-radius: 3px;
 }
