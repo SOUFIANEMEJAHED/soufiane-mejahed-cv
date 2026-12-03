@@ -113,7 +113,7 @@ const built: Item[] = [
     tile: <Tile img="/icons/plein-du-jour.png" />,
     title: "Plein du Jour",
     subtitle: "App iOS et web",
-    right: { label: "pleindujour.fr", href: "https://pleindujour.fr" },
+    right: { label: "App Store", href: "https://apps.apple.com/fr/app/plein-du-jour-prix-carburant/id6842129143" },
     text: "La station la moins chère autour de soi, à partir du flux officiel des prix des carburants. Gratuite, sans publicité et sans compte, avec une page de prix pour 462 villes de France.",
     chips: ["Flutter", "Open data", "Vercel Functions"],
   },
@@ -183,13 +183,13 @@ export default function Home() {
     <main className="px-4 sm:px-6">
       <div className="pt-6 flex justify-center">
         <a
-          href="https://pleindujour.fr"
+          href="https://apps.apple.com/fr/app/plein-du-jour-prix-carburant/id6842129143"
           target="_blank"
           rel="noopener noreferrer"
           className="group inline-flex items-center gap-2.5 rounded-full bg-[#1B2A4A] border border-[#2B4A86] pl-1 pr-3 py-1 text-[13px] text-[#CFE0FF] hover:border-[#4A75C4] transition-colors max-w-full"
         >
           <span className="rounded-full bg-[#0B1222] px-2 py-0.5 text-[12px] font-medium text-white">Nouveau</span>
-          <span className="truncate">Plein du Jour, le carburant le moins cher sans pub</span>
+          <span className="truncate">Plein du Jour est disponible sur l'App Store</span>
           <ArrowRight className="w-3.5 h-3.5 shrink-0 transition-transform group-hover:translate-x-0.5" />
         </a>
       </div>
