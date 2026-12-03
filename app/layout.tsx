@@ -1,35 +1,27 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "@fontsource/inter/400.css";
 import "@fontsource/inter/500.css";
-import "@fontsource/inter/600.css";
-import "@fontsource/jetbrains-mono/400.css";
-import "@fontsource/jetbrains-mono/500.css";
-import "@fontsource/jetbrains-mono/700.css";
 import "./globals.css";
 
+const title = "Soufiane Mejahed, ingénieur logiciel data et IA";
+const description =
+  "Ingénieur logiciel à Paris : pipelines de données, APIs backend et agents IA. Créateur de Plein du Jour, Prêt Civique et Préfecto.";
+
 export const metadata: Metadata = {
-  title: "Soufiane Mejahed — Software Engineer",
-  description:
-    "Ingénieur logiciel — pipelines de données, APIs backend, agents IA et développement full stack.",
-  metadataBase: new URL("https://soufiane-mejahed.vercel.app"),
-  openGraph: {
-    title: "Soufiane Mejahed — Software Engineer",
-    description:
-      "Data pipelines, APIs backend, agents IA et développement full stack.",
-    type: "website",
-  },
+  title,
+  description,
+  metadataBase: new URL("https://soufianemejahed.com"),
+  alternates: { canonical: "/" },
+  openGraph: { title, description, type: "profile", url: "/", locale: "fr_FR", images: ["/badge_pic.png"] },
+  twitter: { card: "summary", title, description },
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export const viewport: Viewport = { themeColor: "#111111" };
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fr">
-      <body className="font-sans bg-graphite text-ink antialiased">
-        {children}
-      </body>
+      <body className="font-sans bg-page text-[#ABABAB] antialiased">{children}</body>
     </html>
   );
 }
