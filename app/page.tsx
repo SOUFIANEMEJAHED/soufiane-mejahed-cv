@@ -118,22 +118,6 @@ const built: Item[] = [
     chips: ["Flutter", "Open data", "Vercel Functions"],
   },
   {
-    tile: <Tile img="/icons/pret-civique.svg" />,
-    title: "Prêt Civique",
-    subtitle: "App web et mobile",
-    right: { label: "pret-civique.fr", href: "https://pret-civique.fr" },
-    text: "Un entraînement gratuit à l'examen civique : 110 questions réparties en 5 thèmes, expliquées en français, en arabe et en anglais.",
-    chips: ["Flutter", "Supabase"],
-  },
-  {
-    tile: <Tile img="/icons/prefecto.svg" />,
-    title: "Préfecto",
-    subtitle: "Pipeline de données",
-    right: { label: "delais-prefecture.fr", href: "https://delais-prefecture.fr" },
-    text: "Les délais réels des titres de séjour par préfecture, calculés à partir de témoignages anonymes. Une médiane n'est publiée qu'à partir de 10 réponses.",
-    chips: ["Python", "Next.js", "Tally"],
-  },
-  {
     tile: <Tile icon={FileCheck2} />,
     title: "JuriScan",
     subtitle: "Extension Chrome, agent IA",
@@ -230,13 +214,10 @@ export default function Home() {
             Java et Angular.
           </p>
           <p>
-            Je construis aussi mes propres produits, gratuits et sans publicité :{" "}
-            <InlineLink href="https://pleindujour.fr" icon="/icons/plein-du-jour.png">Plein du Jour</InlineLink>, les prix
-            des carburants dans <B>462 villes</B> à partir des données officielles,{" "}
-            <InlineLink href="https://pret-civique.fr" icon="/icons/pret-civique.svg">Prêt Civique</InlineLink>, pour
-            préparer l'examen civique en <B>3 langues</B>, et{" "}
-            <InlineLink href="https://delais-prefecture.fr" icon="/icons/prefecto.svg">Préfecto</InlineLink>, les vrais
-            délais des titres de séjour par préfecture.
+            Je construis aussi mes propres produits, comme{" "}
+            <InlineLink href="https://pleindujour.fr" icon="/icons/plein-du-jour.png">Plein du Jour</InlineLink>, une app
+            gratuite et sans publicité qui donne les prix des carburants dans <B>462 villes</B> à partir des données
+            officielles.
           </p>
           <p>
             Côté IA, je conçois des <B>agents</B> avec tool use et des systèmes <B>multi-agents</B>, avec Claude, MCP et

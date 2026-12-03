@@ -5,7 +5,7 @@ import "./globals.css";
 
 const title = "Soufiane Mejahed, ingénieur logiciel data et IA";
 const description =
-  "Ingénieur logiciel à Paris : pipelines de données, APIs backend et agents IA. Créateur de Plein du Jour, Prêt Civique et Préfecto.";
+  "Ingénieur logiciel à Paris : pipelines de données, APIs backend et agents IA. Créateur de Plein du Jour.";
 
 export const metadata: Metadata = {
   title,
